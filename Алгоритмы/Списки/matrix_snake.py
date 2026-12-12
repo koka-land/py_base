@@ -5,7 +5,7 @@ col_count = int(input())
 number = 1
 
 for r in range(row_count):
-    row = []
+    row = []22232222222222
     for _ in range(col_count):
         if r % 2 == 0:
             row.append(number)
